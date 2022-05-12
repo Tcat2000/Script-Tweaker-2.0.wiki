@@ -1,5 +1,7 @@
 In this page you will learn how to make a modpack from scratch, make custom recipes with Script Tweaker, and make an amazing mod pack!
 
+[To Home Page](https://github.com/Tcat2000/Script-Tweaker-2.0/wiki)
+
 ***
 
 Step 1: Installing Mods
