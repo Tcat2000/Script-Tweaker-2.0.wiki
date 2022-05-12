@@ -1,6 +1,4 @@
-Welcome to the Script Tweaker 2.0 wiki!
-
-In this wiki you will learn how to make a modpack from scratch, make custom recipes with Script Tweaker, and make an amazing mod pack!
+In this page you will learn how to make a modpack from scratch, make custom recipes with Script Tweaker, and make an amazing mod pack!
 
 ***
 
