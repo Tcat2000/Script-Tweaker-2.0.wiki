@@ -1,0 +1,1 @@
+[Home](https://github.com/Tcat2000/Script-Tweaker-2.0/wiki)
