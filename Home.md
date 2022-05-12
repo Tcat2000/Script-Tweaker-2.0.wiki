@@ -14,4 +14,4 @@ It is recommended to install Just Enough Items (JEI). Nothing will work in Scrip
 
 Step 3: New Project
 Once you have Script Tweaker installed and open, press the "Start Project" button, name the project, and select a Minecraft Version.
-Now if you remember the new pack folder you make in step 1, copy the address from that folder and paste it in the "Scripts Folder" text field, if you used Cursforge app, then open the profile, go to the dropdown menu, and press "Open Profile Fold" in that folder, add a new folder called `scripts`. copy the address of this folder and paste that in the "Scripts Folder" text field
+Now if you remember the new pack folder you make in step 1, add a new folder called `scripts` in it, then copy the address from that folder and paste it in the "Scripts Folder" text field, if you used Cursforge app, then open the profile, go to the dropdown menu, and press "Open Profile Fold" in that folder, add a new folder called `scripts`. copy the address of this folder and paste that in the "Scripts Folder" text field
